@@ -1,0 +1,93 @@
+<!-- views/index.html -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <title>Live Guessing Game — Chat</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="stylesheet" href="/style.css" />
+</head>
+
+<body>
+    <div class="app">
+        <header class="topbar">
+            <h1>Live Guessing Game</h1>
+            <div id="status" class="status">Lobby</div>
+        </header>
+
+        <main class="layout">
+            <section class="left">
+                <!-- Join / Info -->
+                <div id="joinBox" class="card">
+                    <input id="nameInput" placeholder="Enter your name" maxlength="32" />
+                    <button id="joinBtn">Join Session</button>
+                    <div class="hint">First player becomes Game Master. Wait for at least 3 players to start a round.
+                    </div>
+                </div>
+
+                <!-- Master controls (hidden for players) -->
+                <div id="masterBox" class="card hidden">
+                    <h3>Game Master</h3>
+                    <textarea id="questionInput" placeholder="Type the question..." maxlength="400"></textarea>
+                    <input id="answerInput" placeholder="Correct answer (hidden)" maxlength="200" />
+                    <div class="row">
+                        <input id="roundTimeInput" type="number" min="10" max="300"
+                            placeholder="Seconds (default 60)" />
+                        <button id="setQuestionBtn">Save Q</button>
+                    </div>
+                    <div class="row">
+                        <button id="startRoundBtn" class="primary">Start Round</button>
+                        <button id="nextRoundBtn" class="muted hidden">Next Round (you are GM)</button>
+                    </div>
+                </div>
+
+                <!-- Players list & scores -->
+                <div class="card">
+                    <div class="playersHeader">
+                        <h3>Players <span id="playersCount" class="pill">0</span></h3>
+                    </div>
+                    <ul id="playersList" class="players"></ul>
+                </div>
+            </section>
+
+            <section class="center">
+                <div id="chat" class="chat"></div>
+
+                <div id="answerReveal" class="card hidden">
+                    <strong>Answer:</strong> <span id="revealedAnswer"></span>
+                </div>
+
+                <div id="guessBox" class="card guessbox hidden">
+                    <input id="guessInput" placeholder="Type your guess..." maxlength="200" />
+                    <button id="guessBtn">Send Guess</button>
+                    <div class="meta" id="attemptsMeta">Attempts left: <span id="attemptsLeft">3</span></div>
+                </div>
+            </section>
+
+            <aside class="right">
+                <div class="card">
+                    <h3>Round</h3>
+                    <div>State: <strong id="roundState">Lobby</strong></div>
+                    <div>Timer: <strong id="timerDisplay">—</strong></div>
+                    <div>Question by GM: <div id="currentQuestion" class="qtext">—</div>
+                    </div>
+                    <div id="winnerBox" class="winner hidden">Winner: <span id="winnerName"></span></div>
+                </div>
+
+                <div class="card">
+                    <h3>Scores</h3>
+                    <ul id="scoresList" class="players"></ul>
+                </div>
+            </aside>
+        </main>
+
+        <!-- Toast container -->
+        <div id="toasts" class="toasts"></div>
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="/client.js"></script>
+</body>
+
+</html>

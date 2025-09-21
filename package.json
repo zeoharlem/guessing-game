@@ -1,0 +1,15 @@
+{
+  "name": "live_guessing_game",
+  "version": "1.0.0",
+  "description": "a live guessing game with chabot interface",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Mary Ukpete",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0",
+    "socket.io": "^4.8.1"
+  }
+}
