@@ -4,6 +4,7 @@
   "description": "a live guessing game with chabot interface",
   "main": "app.js",
   "scripts": {
+    "start": "node app.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "author": "Mary Ukpete",
