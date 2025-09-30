@@ -7,7 +7,7 @@
     "start": "node app.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "author": "Mary Ukpete",
+  "author": "Theophilus Alamu",
   "license": "ISC",
   "dependencies": {
     "express": "^5.1.0",

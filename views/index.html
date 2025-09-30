@@ -20,7 +20,7 @@
             <section class="left">
                 <!-- Join / Info -->
                 <div id="joinBox" class="card">
-                    <input id="nameInput" placeholder="Enter your name" maxlength="32" />
+                    <input id="nameInput" placeholder="Enter your name" maxlength="32" style="border: 1px solid #ccc; margin-bottom: 15px;" />
                     <button id="joinBtn">Join Session</button>
                     <div class="hint">First player becomes Game Master. Wait for at least 3 players to start a round.
                     </div>
@@ -68,14 +68,14 @@
             <aside class="right">
                 <div class="card">
                     <h3>Round</h3>
-                    <div>State: <strong id="roundState">Lobby</strong></div>
+                    <div>State: <strong id="roundState">Foyer</strong></div>
                     <div>Timer: <strong id="timerDisplay">—</strong></div>
                     <div>Question by GM: <div id="currentQuestion" class="qtext">—</div>
                     </div>
                     <div id="winnerBox" class="winner hidden">Winner: <span id="winnerName"></span></div>
                 </div>
 
-                <div class="card">
+                <div class="card" style="margin-top: 20px;">
                     <h3>Scores</h3>
                     <ul id="scoresList" class="players"></ul>
                 </div>

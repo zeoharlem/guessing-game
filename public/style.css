@@ -16,8 +16,8 @@
 body {
     margin: 0;
     font-family: Inter, Arial, sans-serif;
-    background: linear-gradient(180deg, #071428 0%, #0f1724 100%);
-    color: #e6eef8;
+    background: #ffffff;
+    color: #000;
     min-height: 100vh;
 }
 
@@ -57,10 +57,9 @@ body {
 /* Card */
 .card {
     background: linear-gradient(180deg, rgba(255, 255, 255, 0.02), rgba(255, 255, 255, 0.01));
-    border: 1px solid rgba(255, 255, 255, 0.04);
+    border: 1px solid #888;
     padding: 12px;
     border-radius: 10px;
-    box-shadow: 0 6px 18px rgba(2, 6, 23, 0.6);
 }
 
 /* left */
@@ -145,13 +144,14 @@ button.primary {
 
 /* chat center */
 .center .chat {
-    background: rgba(0, 0, 0, 0.12);
+    background: #ffffff;
     height: 480px;
     overflow: auto;
     padding: 12px;
     border-radius: 10px;
     display: flex;
     flex-direction: column;
+    border: 1px solid #888;
     gap: 8px;
 }
 
